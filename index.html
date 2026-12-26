@@ -1,291 +1,432 @@
 <!DOCTYPE html>
-<html lang="sk" class="scroll-smooth">
+<html lang="cs" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>helkos. Development | Vianočná Edícia 🎄</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Galfros Family RP CZ SK | Emergency Hamburg RP</title>
+    <link rel="icon" type="image/jpeg" href="Snimek_obrazovky_2026-12-17_195355.jpg">
+    <meta name="theme-color" content="#090d16">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         section, header {
-            scroll-margin-top: 95px;
+            scroll-margin-top: 88px;
         }
         body {
-            background-color: #07110e;
+            background-color: #090d16;
             background-image:
-                radial-gradient(circle at 12% 18%, rgba(220, 38, 38, 0.16) 0%, transparent 42%),
-                radial-gradient(circle at 88% 25%, rgba(22, 163, 74, 0.18) 0%, transparent 45%),
-                radial-gradient(circle at 50% 90%, rgba(234, 179, 8, 0.10) 0%, transparent 50%);
+                radial-gradient(circle at 12% 12%, rgba(59, 130, 246, 0.20) 0%, transparent 45%),
+                radial-gradient(circle at 88% 22%, rgba(220, 38, 38, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 50% 92%, rgba(16, 185, 129, 0.12) 0%, transparent 55%);
+        }
+        .glass {
+            background: rgba(15, 23, 42, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
         }
     </style>
 </head>
-<body class="text-slate-100 font-sans antialiased min-h-screen flex flex-col justify-between">
-
-    <!-- VIANOČNÝ PÁS -->
-    <div class="bg-gradient-to-r from-red-700 via-amber-600 to-emerald-700 text-white text-xs font-extrabold text-center py-2 px-4">
-        🎄 VIANOČNÁ AKCIA: Pošli správu cez Discord účtu <span class="underline">helkos.</span> a máš 100 % ZĽAVU na bota! 🎁
-    </div>
+<body class="text-slate-100 font-sans antialiased min-h-screen flex flex-col justify-between pb-20 md:pb-0 selection:bg-sky-500/30 selection:text-sky-200">
 
     <!-- HLAVIČKA -->
-    <header class="border-b border-emerald-900/50 bg-slate-950/95 sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
-            <a href="#domov" class="flex items-center space-x-3 shrink-0">
-                <div class="bg-gradient-to-tr from-red-600 to-emerald-500 p-2.5 rounded-xl text-white font-black">
-                    <i class="fa-solid fa-tree text-xl"></i>
-                </div>
-                <div class="flex flex-col">
-                    <span class="text-lg sm:text-xl font-black tracking-wider uppercase text-amber-200">
-                        helkos.
+    <header class="glass border-b border-slate-800/80 sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
+            <a href="#domov" class="flex items-center gap-3 min-w-0">
+                <img src="Snimek_obrazovky_2026-12-17_195355.jpg" alt="Logo Galfros Family" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl object-cover border border-sky-400/40 shadow-lg shrink-0">
+                <div class="flex flex-col min-w-0">
+                    <span class="text-base sm:text-xl font-black tracking-wide uppercase text-white truncate">
+                        Galfros Family
                     </span>
-                    <span class="text-[10px] text-emerald-400 font-mono tracking-widest uppercase -mt-1">WINTER / XMAS EDITION</span>
+                    <span class="text-[10px] text-sky-400 font-mono tracking-widest uppercase -mt-0.5 truncate">
+                        RP CZ SK • WINTER EDITION
+                    </span>
                 </div>
             </a>
 
-            <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
-                <a href="#domov" class="hover:text-red-400">Domov</a>
-                <a href="#servery" class="hover:text-red-400">Balíčky Serverov</a>
-                <a href="#cennik" class="hover:text-red-400">Cenník Botov</a>
-                <a href="#kontakt" class="hover:text-red-400">Objednať</a>
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
+                <a href="#domov" class="hover:text-sky-400 transition">Domů</a>
+                <a href="#vedeni" class="hover:text-sky-400 transition">Vedení</a>
+                <a href="#o-serveru" class="hover:text-sky-400 transition">O serveru</a>
+                <a href="#pravidla" class="hover:text-sky-400 transition">Pravidla</a>
+                <a href="#pripojit" class="hover:text-sky-400 transition">Připojit se</a>
             </nav>
 
-            <div class="flex items-center gap-2">
-                <!-- TLAČIDLO PRIAMO NA TVOJ DISCORD ÚČET -->
-                <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-bold px-3.5 py-2.5 rounded-xl flex items-center gap-2">
-                    <i class="fa-brands fa-discord text-base"></i>
-                    <span>helkos.</span>
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition items-center gap-2 shadow-lg shadow-blue-950/60">
+                    <i class="fa-brands fa-discord"></i>
+                    <span>Hrát RP</span>
                 </a>
-                <a href="#kontakt" class="bg-gradient-to-r from-red-600 to-amber-500 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl flex items-center gap-2">
-                    <i class="fa-solid fa-gifts"></i>
-                    <span>Objednať</span>
+                <button id="menuBtn" type="button" aria-label="Otevřít menu" aria-expanded="false" class="md:hidden w-11 h-11 rounded-xl bg-slate-900 border border-slate-700/80 text-slate-200 flex items-center justify-center active:scale-95 transition">
+                    <i id="menuIcon" class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILNÍ MENU -->
+        <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800/80 bg-slate-950/98 px-4 py-4 space-y-2">
+            <a href="#domov" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
+                <span>Domů</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+            </a>
+            <a href="#vedeni" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
+                <span>Vedení serveru</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+            </a>
+            <a href="#o-serveru" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
+                <span>O serveru &amp; Logo</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+            </a>
+            <a href="#pravidla" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
+                <span>Pravidla</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+            </a>
+            <a href="#pripojit" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
+                <span>Připojit se</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+            </a>
+            <div class="pt-2 grid grid-cols-2 gap-2">
+                <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-discord text-sm"></i><span>Discord</span>
                 </a>
+                <button id="copyInviteMobile" type="button" class="bg-slate-800 hover:bg-slate-700 text-slate-100 font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-copy"></i><span>Kopírovat</span>
+                </button>
             </div>
         </div>
     </header>
 
-    <!-- HLAVNÝ OBSAH -->
-    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full space-y-20">
+    <!-- HLAVNÍ OBSAH -->
+    <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 w-full space-y-16 sm:space-y-24">
 
-        <!-- 1. DOMOV -->
-        <section id="domov" class="py-6 space-y-6">
-            <span class="inline-flex items-center gap-2 bg-red-500/15 text-red-300 border border-red-500/30 text-xs font-semibold px-3.5 py-1.5 rounded-full">
-                <i class="fa-solid fa-sleigh text-amber-400"></i> Vianočná ponuka • Robux Cenník (10 R$ – 250 R$)
-            </span>
-            <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight text-white">
-                Vianočné Discord služby od <span class="text-amber-300">helkos.</span>
-            </h1>
-            <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-                Nastav si vlastného Discord bota alebo kompletný komunitný server za Robuxy. Ak napíšeš priamo na môj <strong class="text-indigo-400">Discord účet (<span class="text-white font-mono">helkos.</span>)</strong>, že chceš bota, máš <strong class="text-emerald-400">100 % zľavu</strong>. Noví zákazníci majú <strong class="text-emerald-400">50 % zľavu</strong> a na narodeniny platí <strong class="text-amber-300">80 % zľava</strong>.
-            </p>
-
-            <!-- KARTA DISCORD KONTAKTU -->
-            <div class="bg-indigo-950/80 border border-indigo-500/40 rounded-2xl p-5 max-w-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div class="flex items-center gap-3">
-                    <div class="bg-indigo-600 p-3 rounded-xl text-white text-2xl shrink-0">
-                        <i class="fa-brands fa-discord"></i>
-                    </div>
-                    <div class="text-xs sm:text-sm">
-                        <p class="font-extrabold text-white text-base">Kontaktuj ma na Discorde</p>
-                        <p class="text-indigo-200">Účet: <strong class="text-white font-mono">helkos.</strong> (Bot cez Discord = <span class="text-emerald-400 font-bold">100 % ZĽAVA</span>)</p>
-                    </div>
-                </div>
-                <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-5 py-3 rounded-xl text-center shrink-0 flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-comment-dots"></i>
-                    <span>Otvoriť účet (helkos.)</span>
-                </a>
-            </div>
-
-            <div class="flex flex-wrap gap-4 pt-2">
-                <a href="#servery" class="bg-gradient-to-r from-red-600 to-amber-500 text-white font-bold px-7 py-3.5 rounded-xl">Balíčky serverov</a>
-                <a href="#cennik" class="bg-slate-900 border border-emerald-700/50 text-slate-200 font-semibold px-7 py-3.5 rounded-xl">Cenník botov</a>
-            </div>
-        </section>
-
-        <!-- 2. BALÍČKY SERVEROV -->
-        <section id="servery" class="space-y-10">
-            <div class="text-center max-w-3xl mx-auto space-y-2">
-                <h2 class="text-3xl font-extrabold text-white">🎄 Balíčky Discord Serverov</h2>
-                <p class="text-slate-400 text-sm">Kompletné postavenie, práva, kanály a boti pre tvoju komunitu</p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                <!-- BASIC -->
-                <div class="bg-slate-900/90 border border-emerald-900/60 p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-4">
-                            <h3 class="text-2xl font-black text-white">Basic</h3>
-                            <span class="bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-sm font-black px-3.5 py-1 rounded-full">50 R$</span>
-                        </div>
-                        <p class="text-slate-400 text-xs mb-6">Ideálny štartovací balíček pre menšiu komunitu alebo skupinu kamarátov.</p>
-                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
-                            <li>✓ Kompletná základná štruktúra servera</li>
-                            <li>✓ Max. <strong>10 rolí</strong> + základné práva</li>
-                            <li>✓ Max. <strong>15 kanálov</strong></li>
-                            <li>✓ Uvítací systém & levely</li>
-                            <li>✓ Ticket systém & pravidlá</li>
-                        </ul>
-                    </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold py-3.5 rounded-xl">
-                        Objednať u používateľa helkos.
-                    </a>
+        <!-- 1. DOMŮ + BANNER -->
+        <section id="domov" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="inline-flex items-center gap-2 bg-red-500/15 text-red-300 border border-red-500/30 text-xs font-semibold px-3.5 py-1.5 rounded-full">
+                        <i class="fa-solid fa-snowflake text-sky-300"></i> Galfros Family RP CZ SK
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-semibold px-3 py-1.5 rounded-full">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Emergency Hamburg RP
+                    </span>
                 </div>
 
-                <!-- PRO -->
-                <div class="bg-slate-900 border-2 border-red-500 p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-4">
-                            <h3 class="text-2xl font-black text-amber-300">Pro</h3>
-                            <span class="bg-red-600 text-white text-sm font-black px-3.5 py-1 rounded-full">120 R$</span>
-                        </div>
-                        <p class="text-slate-300 text-xs mb-6">Rozšírený komunitný server s pokročilými systémami a ochranou.</p>
-                        <ul class="space-y-3 text-sm text-slate-200 mb-8">
-                            <li>✓ <strong>Všetko z Basic balíčka</strong></li>
-                            <li>✓ Max. <strong>25 rolí</strong> (farebné a reakčné)</li>
-                            <li>✓ Max. <strong>30 kanálov</strong></li>
-                            <li>✓ Logy, stats kanály & anti-spam</li>
-                            <li>✓ Pokročilé nastavenie viacerých botov</li>
-                        </ul>
-                    </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-gradient-to-r from-red-600 to-amber-500 hover:from-red-500 hover:to-amber-400 text-white text-sm font-black py-3.5 rounded-xl">
-                        Objednať u používateľa helkos.
-                    </a>
-                </div>
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white">
+                    Tvůj příběh začíná v <span class="bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">Galfros Family</span>
+                </h1>
 
-                <!-- VIP -->
-                <div class="bg-slate-900/90 border border-amber-500/40 p-8 rounded-3xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-4">
-                            <h3 class="text-2xl font-black text-amber-400">VIP</h3>
-                            <span class="bg-amber-500/15 text-amber-300 border border-amber-500/30 text-sm font-black px-3.5 py-1 rounded-full">250 R$</span>
-                        </div>
-                        <p class="text-slate-400 text-xs mb-6">Maximálna výbava bez obmedzení, vlastný bot a prednostná podpora.</p>
-                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
-                            <li>★ <strong>Všetko z Pro balíčka</strong></li>
-                            <li>✓ <strong>Neobmedzený</strong> počet rolí a kanálov</li>
-                            <li>✓ Full custom dizajn & Automod</li>
-                            <li>✓ Vlastný bot & ekonomika na serveri</li>
-                            <li>✓ <strong>Prioritná podpora</strong> (7 dní zdarma)</li>
-                        </ul>
-                    </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold py-3.5 rounded-xl">
-                        Objednať u používateľa helkos.
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. CENNÍK BOTOV -->
-        <section id="cennik" class="space-y-10">
-            <div class="text-center max-w-3xl mx-auto space-y-2">
-                <h2 class="text-3xl font-extrabold text-white">🎅 Samostatné Discord Boty</h2>
-                <p class="text-slate-400 text-sm">
-                    Ak napíšeš cez Discord na účet <strong class="text-indigo-400">helkos.</strong>, že chceš bota, máš <strong class="text-emerald-400">100 % ZĽAVU</strong>!
+                <p class="text-slate-300 text-sm sm:text-lg max-w-2xl leading-relaxed">
+                    Přidej se k našemu CZ/SK RP serveru, kde má každá akce váhu, komunita drží spolu a prostor dostanou jak nováčci, tak zkušení hráči. Vybuduj si vlastní cestu, zapoj se do dění ve městě a staň se součástí rodiny.
                 </p>
-            </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-slate-900/90 border border-emerald-900/50 p-6 rounded-2xl flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs font-mono text-emerald-400 font-bold">10 R$ • 100 % zľava cez Discord</span>
-                        <h3 class="text-lg font-bold text-white my-2">Základné Úpravy</h3>
-                        <p class="text-slate-400 text-xs mb-4">Drobné opravy kódu alebo úprava rolí a práv.</p>
-                    </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block text-center w-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold py-3 rounded-xl">
-                        Napísať účtu helkos.
+                <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1">
+                    <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-blue-950/60">
+                        <i class="fa-brands fa-discord text-lg"></i>
+                        <span>Připojit se na Discord</span>
+                    </a>
+                    <button id="copyInviteHero" type="button" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>Kopírovat pozvánku</span>
+                    </button>
+                    <a href="#vedeni" class="bg-slate-900/60 hover:bg-slate-800 border border-slate-800 text-slate-300 font-semibold px-5 py-3.5 rounded-xl transition text-center">
+                        Vedení serveru
                     </a>
                 </div>
 
-                <div class="bg-slate-900/90 border border-emerald-900/50 p-6 rounded-2xl flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs font-mono text-emerald-400 font-bold">50 R$ • 100 % zľava cez Discord</span>
-                        <h3 class="text-lg font-bold text-white my-2">Mini Bot</h3>
-                        <p class="text-slate-400 text-xs mb-4">Jednoduchý funkčný bot so základnými príkazmi.</p>
+                <!-- RYCHLÉ METRIKY -->
+                <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl">
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
+                        <p class="text-lg sm:text-xl font-black text-sky-400">CZ / SK</p>
+                        <p class="text-[11px] text-slate-400">Komunita</p>
                     </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block text-center w-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold py-3 rounded-xl">
-                        Napísať účtu helkos.
-                    </a>
-                </div>
-
-                <div class="bg-slate-900 border border-red-500/60 p-6 rounded-2xl flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs font-mono text-amber-300 font-bold">120 R$ • 100 % zľava cez Discord</span>
-                        <h3 class="text-lg font-bold text-white my-2">Pokročilý Bot</h3>
-                        <p class="text-slate-400 text-xs mb-4">Custom bot s tlačidlami, moderáciou a panelom.</p>
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
+                        <p class="text-lg sm:text-xl font-black text-amber-300">3</p>
+                        <p class="text-[11px] text-slate-400">Členové vedení</p>
                     </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block text-center w-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold py-3 rounded-xl">
-                        Napísať účtu helkos.
-                    </a>
-                </div>
-
-                <div class="bg-slate-900/90 border border-emerald-900/50 p-6 rounded-2xl flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs font-mono text-emerald-400 font-bold">250 R$ • 100 % zľava cez Discord</span>
-                        <h3 class="text-lg font-bold text-white my-2">AI Smart Bot</h3>
-                        <p class="text-slate-400 text-xs mb-4">Inteligentný AI bot integrovaný priamo do servera.</p>
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
+                        <p class="text-lg sm:text-xl font-black text-emerald-400">24/7</p>
+                        <p class="text-[11px] text-slate-400">RP atmosféra</p>
                     </div>
-                    <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="block text-center w-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold py-3 rounded-xl">
-                        Napísať účtu helkos.
-                    </a>
                 </div>
             </div>
-        </section>
 
-        <!-- 4. OBJEDNÁVKOVÝ FORMULÁR -->
-        <section id="kontakt" class="max-w-xl mx-auto space-y-6">
-            <div class="text-center space-y-2">
-                <h2 class="text-3xl font-extrabold text-white">🎁 Objednávka & Kontakt</h2>
-                <p class="text-slate-400 text-xs">
-                    Najrýchlejšie ma zastihneš na Discorde na účte <strong class="text-indigo-400">helkos.</strong> alebo cez e-mail <strong class="text-emerald-400">helkos.sk@gmail.com</strong>.
-                </p>
-            </div>
-
-            <!-- TLAČIDLO PRIAMO NA TVOJ DISCORD ÚČET -->
-            <div class="text-center">
-                <a href="https://discord.com/users/helkos." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-base px-8 py-4 rounded-2xl shadow-xl transition w-full sm:w-auto">
-                    <i class="fa-brands fa-discord text-2xl"></i>
-                    <span>Môj Discord účet: helkos.</span>
-                </a>
-            </div>
-
-            <form action="https://formsubmit.co/helkos.sk@gmail.com" method="POST" class="bg-slate-900 border border-emerald-900/60 p-8 rounded-2xl space-y-5 shadow-2xl">
-                <input type="hidden" name="_subject" value="Nová objednávka — helkos.">
-                <input type="hidden" name="_captcha" value="false">
-
-                <div>
-                    <label class="block text-xs font-semibold text-slate-400 uppercase mb-2">Tvoj Discord Nick / E-mail *</label>
-                    <input type="text" name="Kontakt" required class="w-full bg-slate-950 border border-emerald-900/60 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-red-500" placeholder="napr. tvoj_nick alebo tvoj@email.sk">
-                </div>
-
-                <div>
-                    <label class="block text-xs font-semibold text-slate-400 uppercase mb-2">Vyber si balíček alebo bota *</label>
-                    <select name="Vybrana_sluzba" class="w-full bg-slate-950 border border-emerald-900/60 text-amber-300 font-bold rounded-xl px-4 py-3 text-sm focus:outline-none">
-                        <option value="Bot cez Discord (100 % zlava)">🤖 Bot cez Discord (100 % zľava)</option>
-                        <option value="Server Balicek: BASIC (50 R$)">🎄 Server Balíček: BASIC (50 R$)</option>
-                        <option value="Server Balicek: PRO (120 R$)" selected>🎁 Server Balíček: PRO (120 R$)</option>
-                        <option value="Server Balicek: VIP (250 R$)">👑 Server Balíček: VIP (250 R$)</option>
-                        <option value="Bot: Zakladne Upravy (100 % zlava cez Discord)">🤖 Bot: Základné Úpravy (100 % zľava cez Discord)</option>
-                        <option value="Bot: Mini Bot (100 % zlava cez Discord)">🤖 Bot: Mini Bot (100 % zľava cez Discord)</option>
-                        <option value="Bot: Pokrocily Bot (100 % zlava cez Discord)">🤖 Bot: Pokročilý Bot (100 % zľava cez Discord)</option>
-                        <option value="Bot: AI Smart Bot (100 % zlava cez Discord)">🤖 Bot: AI Smart Bot (100 % zľava cez Discord)</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label class="block text-xs font-semibold text-slate-400 uppercase mb-2">Detailný popis požiadavky *</label>
-                    <textarea name="Popis_poziadavky" rows="4" required class="w-full bg-slate-950 border border-emerald-900/60 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-red-500" placeholder="Napíš čo presne potrebuješ..."></textarea>
-                </div>
-
-                <button type="submit" class="w-full bg-gradient-to-r from-red-600 to-amber-500 hover:from-red-500 hover:to-amber-400 text-white font-bold py-3.5 rounded-xl shadow-lg transition cursor-pointer flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-paper-plane"></i>
-                    <span>Odoslať správu / objednávku</span>
+            <div class="lg:col-span-5">
+                <button type="button" data-preview="banner.jpg" data-caption="Galfros Family RP CZ SK — Zimní banner" class="group relative w-full rounded-3xl overflow-hidden border border-slate-700/80 bg-slate-900 shadow-2xl block text-left focus:outline-none focus:ring-2 focus:ring-sky-400">
+                    <img src="banner.jpg" alt="Galfros Family RP CZ SK Banner" class="w-full h-auto object-cover block group-hover:scale-[1.02] transition duration-300">
+                    <span class="absolute bottom-3 right-3 bg-slate-950/85 text-slate-100 text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-700/80 flex items-center gap-1.5">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i> Náhled
+                    </span>
                 </button>
-            </form>
+            </div>
+        </section>
+
+        <!-- 2. VEDENÍ SERVERU -->
+        <section id="vedeni" class="space-y-6 sm:space-y-8">
+            <div class="space-y-1.5">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Vedení serveru</h2>
+                <p class="text-slate-400 text-sm">Hlavní lidé, kteří se starají o chod, směr a komunitu Galfros Family</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+                <div class="bg-slate-900/95 border border-amber-500/40 p-6 rounded-2xl space-y-2.5 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-300 bg-amber-500/15 px-3 py-1 rounded-full">
+                            Majiteľ
+                        </span>
+                        <i class="fa-solid fa-crown text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-white">Galfros</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Hlavní zakladatel a majitel projektu Galfros Family.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900/95 border border-blue-500/40 p-6 rounded-2xl space-y-2.5 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-blue-300 bg-blue-500/15 px-3 py-1 rounded-full">
+                            Sp.Majitel
+                        </span>
+                        <i class="fa-solid fa-shield-halved text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-white">Stoficek</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Spolumajitel podílející se na vedení a rozvoji serveru.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900/95 border border-emerald-500/40 p-6 rounded-2xl space-y-2.5 shadow-lg">
+                    <div class="flex items-center justify-between">
+                        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 px-3 py-1 rounded-full">
+                            Hl.manazer
+                        </span>
+                        <i class="fa-solid fa-user-tie text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-white">Glomaty_</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Hlavní manažer koordinující organizaci, systém a tým.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. O SERVERU + LOGO KARTA -->
+        <section id="o-serveru" class="space-y-6 sm:space-y-8">
+            <div class="space-y-1.5">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Proč právě Galfros Family?</h2>
+                <p class="text-slate-400 text-sm">Základní pilíře, na kterých stojí náš RP zážitek</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch">
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+                    <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-masks-theater"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Kvalitní Roleplay</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Důraz na plynulé RP situace, férový přístup a zábavu bez zbytečného chaosu.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Silná komunita</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Přátelské prostředí, aktivní hráči a tým, který ti rád pomůže se začátky.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/90 border border-slate-800 p-6 rounded-2xl space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-calendar-star"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Akce &amp; Vývoj</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Pravidelné komunitní události, nové možnosti a postupné vylepšování serveru.
+                        </p>
+                    </div>
+                </div>
+
+                <button type="button" data-preview="Snimek_obrazovky_2026-12-17_195355.jpg" data-caption="Galfros Family RP CZ/SK — Oficiální logo" class="lg:col-span-4 bg-slate-900/95 border border-slate-800 hover:border-sky-500/50 rounded-2xl p-4 flex flex-col justify-between gap-3 text-left transition group">
+                    <div class="rounded-xl overflow-hidden border border-slate-700/70">
+                        <img src="Snimek_obrazovky_2026-12-17_195355.jpg" alt="Galfros Family RP CZ/SK Logo" class="w-full h-48 object-cover block group-hover:scale-[1.03] transition duration-300">
+                    </div>
+                    <div class="text-center space-y-1">
+                        <p class="text-sm font-bold text-white">Oficiální logo RP CZ/SK</p>
+                        <p class="text-xs text-slate-400">Kliknutím zobrazíš náhled</p>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- 4. ZÁKLADNÍ PRAVIDLA -->
+        <section id="pravidla" class="space-y-6 sm:space-y-8">
+            <div class="space-y-1.5">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Základní pravidla</h2>
+                <p class="text-slate-400 text-sm">Dodržováním těchto bodů udržíš server příjemný pro všechny</p>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 sm:p-8 space-y-4">
+                <div class="flex items-start gap-3.5">
+                    <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">1</span>
+                    <p class="text-slate-300 text-sm"><strong class="text-white">Respekt k ostatním:</strong> Žádné urážky, toxické chování ani obtěžování mimo RP.</p>
+                </div>
+                <div class="flex items-start gap-3.5">
+                    <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">2</span>
+                    <p class="text-slate-300 text-sm"><strong class="text-white">Dodržování RP zásad:</strong> Hraj reálně v rámci možností postavy a situace na serveru.</p>
+                </div>
+                <div class="flex items-start gap-3.5">
+                    <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">3</span>
+                    <p class="text-slate-300 text-sm"><strong class="text-white">Zákaz podvodů a spamu:</strong> Žádné zneužívání chyb, reklama ani zbytečný spam v kanálech.</p>
+                </div>
+                <div class="flex items-start gap-3.5">
+                    <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">4</span>
+                    <p class="text-slate-300 text-sm"><strong class="text-white">Pokyny vedení:</strong> Rozhodnutí admin týmu a vedení serveru respektuj; případné nejasnosti řeš v ticketu.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PŘIPOJIT SE -->
+        <section id="pripojit" class="bg-gradient-to-br from-blue-950/75 via-slate-900 to-slate-950 border border-blue-500/30 rounded-3xl p-6 sm:p-10 text-center space-y-5 shadow-2xl">
+            <h2 class="text-2xl sm:text-4xl font-black text-white">Chceš se přidat do Galfros Family?</h2>
+            <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
+                Vstup na náš Discord server, projdi si aktuální oznámení, vyber si role a zapoj se do RP.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+                <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition">
+                    <i class="fa-brands fa-discord text-xl"></i>
+                    <span>Připojit se na Discord</span>
+                </a>
+                <button id="copyInviteSection" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-6 py-4 rounded-2xl transition">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>discord.gg/EUcyU9n9A</span>
+                </button>
+            </div>
         </section>
 
     </main>
 
-    <footer class="border-t border-emerald-900/50 bg-slate-950 py-6 text-center text-xs text-slate-500">
-        <p>&copy; 2026 <span class="text-emerald-400 font-semibold">helkos.</span> • Vianočná Edícia 🎄</p>
+    <!-- PATIČKA -->
+    <footer class="border-t border-slate-800/80 bg-slate-950 py-6 px-4 text-center text-xs text-slate-500 space-y-1.5">
+        <p>&copy; 2026 <span class="text-slate-300 font-semibold">Galfros Family RP CZ SK</span> • Všechna práva vyhrazena</p>
+        <p>
+            Web vytvořil <span class="text-sky-400 font-semibold">helkos.</span> •
+            <a href="mailto:helkos.sk@gmail.com" class="hover:text-slate-300 underline">helkos.sk@gmail.com</a>
+        </p>
     </footer>
 
+    <!-- FIXNÍ MOBILNÍ LIŠTA -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 glass border-t border-slate-800 px-3 py-2.5">
+        <div class="max-w-md mx-auto grid grid-cols-3 gap-2">
+            <a href="#vedeni" class="bg-slate-900/90 border border-slate-800 text-slate-200 rounded-xl py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-users text-sky-400"></i><span>Vedení</span>
+            </a>
+            <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 text-white rounded-xl py-2.5 text-xs font-bold flex items-center justify-center gap-1.5 shadow-lg">
+                <i class="fa-brands fa-discord"></i><span>Discord</span>
+            </a>
+            <button id="copyInviteBar" type="button" class="bg-slate-900/90 border border-slate-800 text-slate-200 rounded-xl py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5">
+                <i class="fa-regular fa-copy text-emerald-400"></i><span>Odkaz</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- NÁHLED OBRÁZKU (LIGHTBOX) -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-sm items-center justify-center p-4">
+        <div class="max-w-3xl w-full bg-slate-900 border border-slate-700 rounded-3xl overflow-hidden shadow-2xl space-y-3 p-4">
+            <div class="flex items-center justify-between gap-3">
+                <p id="lightboxCaption" class="text-sm font-bold text-white truncate">Náhled</p>
+                <button id="lightboxClose" type="button" class="w-10 h-10 rounded-xl bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <img id="lightboxImg" src="" alt="" class="w-full max-h-[75vh] object-contain rounded-2xl bg-slate-950">
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFIKACE -->
+    <div id="toast" class="fixed top-24 right-4 z-50 hidden bg-emerald-600 text-white text-xs sm:text-sm font-bold px-4 py-3 rounded-xl shadow-xl items-center gap-2">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Pozvánka na Discord byla zkopírována!</span>
+    </div>
+
+    <script>
+        const INVITE_URL = "https://discord.gg/EUcyU9n9A";
+
+        // Mobilní menu
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuIcon = document.getElementById("menuIcon");
+
+        menuBtn?.addEventListener("click", () => {
+            const isOpen = !mobileMenu.classList.contains("hidden");
+            mobileMenu.classList.toggle("hidden", isOpen);
+            menuBtn.setAttribute("aria-expanded", String(!isOpen));
+            menuIcon.className = isOpen ? "fa-solid fa-bars text-lg" : "fa-solid fa-xmark text-lg";
+        });
+
+        document.querySelectorAll(".mobile-link").forEach((link) => {
+            link.addEventListener("click", () => {
+                mobileMenu?.classList.add("hidden");
+                menuBtn?.setAttribute("aria-expanded", "false");
+                if (menuIcon) menuIcon.className = "fa-solid fa-bars text-lg";
+            });
+        });
+
+        // Kopírování pozvánky + toast
+        const toast = document.getElementById("toast");
+        let toastTimer = null;
+
+        async function copyInvite() {
+            try {
+                await navigator.clipboard.writeText(INVITE_URL);
+            } catch {
+                const ta = document.createElement("textarea");
+                ta.value = INVITE_URL;
+                ta.style.position = "fixed";
+                ta.style.opacity = "0";
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand("copy");
+                document.body.removeChild(ta);
+            }
+            if (!toast) return;
+            toast.classList.remove("hidden");
+            toast.classList.add("flex");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add("hidden");
+                toast.classList.remove("flex");
+            }, 2400);
+        }
+
+        ["copyInviteHero", "copyInviteMobile", "copyInviteSection", "copyInviteBar"].forEach((id) => {
+            document.getElementById(id)?.addEventListener("click", copyInvite);
+        });
+
+        // Lightbox náhled
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightboxImg");
+        const lightboxCaption = document.getElementById("lightboxCaption");
+        const lightboxClose = document.getElementById("lightboxClose");
+
+        document.querySelectorAll("[data-preview]").forEach((el) => {
+            el.addEventListener("click", () => {
+                if (!lightbox || !lightboxImg || !lightboxCaption) return;
+                lightboxImg.src = el.getAttribute("data-preview") || "";
+                lightboxCaption.textContent = el.getAttribute("data-caption") || "Náhled";
+                lightbox.classList.remove("hidden");
+                lightbox.classList.add("flex");
+            });
+        });
+
+        function closeLightbox() {
+            lightbox?.classList.add("hidden");
+            lightbox?.classList.remove("flex");
+        }
+
+        lightboxClose?.addEventListener("click", closeLightbox);
+        lightbox?.addEventListener("click", (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") closeLightbox();
+        });
+    </script>
 </body>
 </html>
