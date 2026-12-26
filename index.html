@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Galfros Family RP CZ SK | Silvestrovská edícia (29. 12. 2026 – 5. 1. 2027)</title>
-    <link rel="icon" type="image/jpeg" href="logo.jpg">
     <meta name="theme-color" content="#090b14">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -32,7 +31,9 @@
     <header class="glass border-b border-amber-500/20 sticky top-0 z-40">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
             <a href="#domov" class="flex items-center gap-3 min-w-0">
-                <img src="logo.jpg" alt="Logo Galfros Family" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl object-cover border border-amber-400/50 shadow-lg shrink-0">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-amber-400/25 to-blue-600/25 border border-amber-400/50 shadow-lg flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-champagne-glasses text-amber-300 text-lg"></i>
+                </div>
                 <div class="flex flex-col min-w-0">
                     <span class="text-base sm:text-xl font-black tracking-wide uppercase text-white truncate">
                         Galfros Family
@@ -43,10 +44,9 @@
                 </div>
             </a>
 
-            <nav class="hidden md:flex items-center space-x-5 text-sm font-medium text-slate-300">
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
                 <a href="#domov" class="hover:text-amber-300 transition">Domů</a>
                 <a href="#vedeni" class="hover:text-amber-300 transition">Vedení</a>
-                <a href="#galerie" class="hover:text-amber-300 transition">Galerie</a>
                 <a href="#pravidla" class="hover:text-amber-300 transition">RP Pravidla</a>
                 <a href="#pripojit" class="hover:text-amber-300 transition">Připojit se</a>
             </nav>
@@ -70,9 +70,6 @@
             <a href="#vedeni" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
                 <span>Vedení serveru</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
             </a>
-            <a href="#galerie" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
-                <span>Galerie &amp; Logo</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
-            </a>
             <a href="#pravidla" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
                 <span>RP Pravidla</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
             </a>
@@ -93,67 +90,53 @@
     <!-- HLAVNÍ OBSAH -->
     <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 w-full space-y-16 sm:space-y-24">
 
-        <!-- 1. DOMŮ + BANNER -->
-        <section id="domov" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            <div class="lg:col-span-7 space-y-5 sm:space-y-6">
-                <div class="flex flex-wrap items-center gap-2">
-                    <span class="inline-flex items-center gap-2 bg-amber-500/15 text-amber-300 border border-amber-400/35 text-xs font-semibold px-3.5 py-1.5 rounded-full">
-                        <i class="fa-solid fa-champagne-glasses text-amber-300"></i> Brzy: 29. 12. 2026 – 5. 1. 2027
-                    </span>
-                    <span class="inline-flex items-center gap-1.5 bg-sky-500/15 text-sky-300 border border-sky-400/30 text-xs font-semibold px-3 py-1.5 rounded-full">
-                        <i class="fa-solid fa-fireworks"></i> Emergency Hamburg &amp; FiveM RP
-                    </span>
-                </div>
-
-                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white">
-                    Silvestr &amp; Nový rok v <span class="bg-gradient-to-r from-amber-300 via-sky-300 to-purple-400 bg-clip-text text-transparent">Galfros Family</span>
-                </h1>
-
-                <p class="text-slate-300 text-sm sm:text-lg max-w-2xl leading-relaxed">
-                    Připrav se na konec roku 2026 a přivítání 2027 v našem CZ/SK RP serveru. Silvestrovská edice proběhne od <strong class="text-amber-200">29. 12. 2026 do 5. 1. 2027</strong> — těšit se můžeš na večerní srazy, ohňostroje a silnou komunitu.
-                </p>
-
-                <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1">
-                    <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-blue-600 hover:from-amber-400 hover:to-blue-500 text-slate-950 font-black px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-amber-950/50">
-                        <i class="fa-brands fa-discord text-lg"></i>
-                        <span>Připojit se na Discord</span>
-                    </a>
-                    <button id="copyInviteHero" type="button" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
-                        <i class="fa-regular fa-copy"></i>
-                        <span>Kopírovat pozvánku</span>
-                    </button>
-                    <a href="#pravidla" class="bg-slate-900/60 hover:bg-slate-800 border border-slate-800 text-slate-300 font-semibold px-5 py-3.5 rounded-xl transition text-center">
-                        RP Pravidla
-                    </a>
-                </div>
-
-                <!-- RYCHLÉ METRIKY -->
-                <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl">
-                    <div class="bg-slate-900/80 border border-amber-500/25 rounded-2xl p-3.5 text-center">
-                        <p class="text-lg sm:text-xl font-black text-amber-300">29.12–5.1</p>
-                        <p class="text-[11px] text-slate-400">Plánovaný event</p>
-                    </div>
-                    <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
-                        <p class="text-lg sm:text-xl font-black text-sky-400">4</p>
-                        <p class="text-[11px] text-slate-400">Vedení serveru</p>
-                    </div>
-                    <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
-                        <p class="text-lg sm:text-xl font-black text-emerald-400">33</p>
-                        <p class="text-[11px] text-slate-400">RP bodů</p>
-                    </div>
-                </div>
+        <!-- 1. DOMŮ -->
+        <section id="domov" class="space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-2 bg-amber-500/15 text-amber-300 border border-amber-400/35 text-xs font-semibold px-3.5 py-1.5 rounded-full">
+                    <i class="fa-solid fa-champagne-glasses text-amber-300"></i> Brzy: 29. 12. 2026 – 5. 1. 2027
+                </span>
+                <span class="inline-flex items-center gap-1.5 bg-sky-500/15 text-sky-300 border border-sky-400/30 text-xs font-semibold px-3 py-1.5 rounded-full">
+                    <i class="fa-solid fa-fireworks"></i> Emergency Hamburg &amp; FiveM RP
+                </span>
             </div>
 
-            <div class="lg:col-span-5">
-                <button type="button" data-preview="banner.jpg" data-caption="Galfros Family RP CZ/SK — Silvestrovský banner (29. 12. 2026 – 5. 1. 2027)" class="group relative w-full rounded-3xl overflow-hidden border border-amber-400/35 bg-slate-900 shadow-2xl block text-left focus:outline-none focus:ring-2 focus:ring-amber-400">
-                    <img src="banner.jpg" alt="Galfros Family RP CZ SK Silvestrovský Banner" class="w-full h-auto object-cover block group-hover:scale-[1.02] transition duration-300">
-                    <span class="absolute top-3 left-3 bg-amber-400 text-slate-950 text-[11px] font-black px-3 py-1 rounded-full uppercase tracking-wide shadow">
-                        Od 29. 12.
-                    </span>
-                    <span class="absolute bottom-3 right-3 bg-slate-950/85 text-slate-100 text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-700/80 flex items-center gap-1.5">
-                        <i class="fa-solid fa-magnifying-glass-plus"></i> Náhled
-                    </span>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-white max-w-4xl">
+                Silvestr &amp; Nový rok v <span class="bg-gradient-to-r from-amber-300 via-sky-300 to-purple-400 bg-clip-text text-transparent">Galfros Family</span>
+            </h1>
+
+            <p class="text-slate-300 text-sm sm:text-lg max-w-2xl leading-relaxed">
+                Připrav se na konec roku 2026 a přivítání 2027 v našem CZ/SK RP serveru. Silvestrovská edice proběhne od <strong class="text-amber-200">29. 12. 2026 do 5. 1. 2027</strong> — těšit se můžeš na večerní srazy, ohňostroje a silnou komunitu.
+            </p>
+
+            <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1">
+                <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-blue-600 hover:from-amber-400 hover:to-blue-500 text-slate-950 font-black px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-amber-950/50">
+                    <i class="fa-brands fa-discord text-lg"></i>
+                    <span>Připojit se na Discord</span>
+                </a>
+                <button id="copyInviteHero" type="button" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Kopírovat pozvánku</span>
                 </button>
+                <a href="#pravidla" class="bg-slate-900/60 hover:bg-slate-800 border border-slate-800 text-slate-300 font-semibold px-5 py-3.5 rounded-xl transition text-center">
+                    RP Pravidla
+                </a>
+            </div>
+
+            <!-- RYCHLÉ METRIKY -->
+            <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl">
+                <div class="bg-slate-900/80 border border-amber-500/25 rounded-2xl p-3.5 text-center">
+                    <p class="text-lg sm:text-xl font-black text-amber-300">29.12–5.1</p>
+                    <p class="text-[11px] text-slate-400">Plánovaný event</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
+                    <p class="text-lg sm:text-xl font-black text-sky-400">4</p>
+                    <p class="text-[11px] text-slate-400">Vedení serveru</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
+                    <p class="text-lg sm:text-xl font-black text-emerald-400">33</p>
+                    <p class="text-[11px] text-slate-400">RP bodů</p>
+                </div>
             </div>
         </section>
 
@@ -181,7 +164,7 @@
                 <div class="bg-slate-900/95 border border-sky-500/50 p-5 rounded-2xl space-y-2 shadow-lg">
                     <div class="flex items-center justify-between">
                         <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-sky-300 bg-sky-500/15 px-2.5 py-1 rounded-full">
-                            2. Zástupca hl. majitela
+                           Zástupca hl. majitela
                         </span>
                         <i class="fa-solid fa-code text-sky-400"></i>
                     </div>
@@ -194,7 +177,7 @@
                 <div class="bg-slate-900/95 border border-purple-500/40 p-5 rounded-2xl space-y-2 shadow-lg">
                     <div class="flex items-center justify-between">
                         <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-purple-300 bg-purple-500/15 px-2.5 py-1 rounded-full">
-                            Hlsp.majitel
+                            Hl.Sp.Majitel
                         </span>
                         <i class="fa-solid fa-star text-purple-400"></i>
                     </div>
@@ -219,57 +202,7 @@
             </div>
         </section>
 
-        <!-- 3. GALERIE A LOGO -->
-        <section id="galerie" class="space-y-6 sm:space-y-8">
-            <div class="space-y-1.5">
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Galerie serveru &amp; Logo</h2>
-                <p class="text-slate-400 text-sm">Oficiální logo a momentky ze srazů a RP akcí Galfros Family (kliknutím otevřeš náhled)</p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-                <button type="button" data-preview="logo.jpg" data-caption="Oficiální logo — Galfros Family RP CZ/SK" class="group bg-slate-900/95 border border-slate-800 hover:border-sky-500/50 rounded-2xl p-3 text-left transition space-y-2.5">
-                    <div class="rounded-xl overflow-hidden aspect-[4/3] bg-slate-950">
-                        <img src="logo.jpg" alt="Logo Galfros Family" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div>
-                        <p class="text-sm font-bold text-white">Oficiální logo</p>
-                        <p class="text-xs text-slate-400">Galfros Family RP CZ/SK</p>
-                    </div>
-                </button>
-
-                <button type="button" data-preview="banner.jpg" data-caption="Silvestrovský banner — 29. 12. 2026 – 5. 1. 2027" class="group bg-slate-900/95 border border-slate-800 hover:border-amber-400/50 rounded-2xl p-3 text-left transition space-y-2.5">
-                    <div class="rounded-xl overflow-hidden aspect-[4/3] bg-slate-950">
-                        <img src="banner.jpg" alt="Silvestrovský banner" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div>
-                        <p class="text-sm font-bold text-white">Silvestrovský Banner</p>
-                        <p class="text-xs text-slate-400">29. 12. 2026 – 5. 1. 2027</p>
-                    </div>
-                </button>
-
-                <button type="button" data-preview="sraz1.jpg" data-caption="Sraz vozidel a pódium — 11. 12. 2026" class="group bg-slate-900/95 border border-slate-800 hover:border-purple-500/50 rounded-2xl p-3 text-left transition space-y-2.5">
-                    <div class="rounded-xl overflow-hidden aspect-[4/3] bg-slate-950">
-                        <img src="sraz1.jpg" alt="Sraz vozidel 11.12.2026" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div>
-                        <p class="text-sm font-bold text-white">Sraz u pódia</p>
-                        <p class="text-xs text-slate-400">11. 12. 2026 • RP momentka</p>
-                    </div>
-                </button>
-
-                <button type="button" data-preview="sraz2.jpg" data-caption="Noční sraz komunity — 02. 12. 2026" class="group bg-slate-900/95 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-3 text-left transition space-y-2.5">
-                    <div class="rounded-xl overflow-hidden aspect-[4/3] bg-slate-950">
-                        <img src="sraz2.jpg" alt="Noční sraz 02.12.2026" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div>
-                        <p class="text-sm font-bold text-white">Noční RP sraz</p>
-                        <p class="text-xs text-slate-400">02. 12. 2026 • Vozový park</p>
-                    </div>
-                </button>
-            </div>
-        </section>
-
-        <!-- 4. RP PRAVIDLA -->
+        <!-- 3. RP PRAVIDLA -->
         <section id="pravidla" class="space-y-6 sm:space-y-8">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div class="space-y-1.5">
@@ -335,14 +268,14 @@
             </div>
         </section>
 
-        <!-- 5. PŘIPOJIT SE -->
+        <!-- 4. PŘIPOJIT SE -->
         <section id="pripojit" class="bg-gradient-to-br from-amber-950/35 via-slate-900 to-blue-950/60 border border-amber-400/30 rounded-3xl p-6 sm:p-10 text-center space-y-5 shadow-2xl">
             <h2 class="text-2xl sm:text-4xl font-black text-white">Silvestrovský event začíná 29. 12. 2026</h2>
             <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
-                Připoj se na Discord už teď, ať ti neunikne start v <strong class="text-amber-200">29. 12. 2026</strong> ani sváteční RP až do <strong class="text-amber-200">5. 1. 2027</strong>.
+                Připoj se na Discord už teď, ať ti neunikne start <strong class="text-amber-200">29. 12. 2026</strong> ani sváteční RP až do <strong class="text-amber-200">5. 1. 2027</strong>.
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
-                <a href="https://discord.gg/EUcyU9n9A" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition">
+                <a href="https://discord.gg/AcmvWNaEh" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition">
                     <i class="fa-brands fa-discord text-xl"></i>
                     <span>Připojit se na Discord</span>
                 </a>
@@ -376,19 +309,6 @@
             <button id="copyInviteBar" type="button" class="bg-slate-900/90 border border-slate-800 text-slate-200 rounded-xl py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5">
                 <i class="fa-regular fa-copy text-emerald-400"></i><span>Odkaz</span>
             </button>
-        </div>
-    </div>
-
-    <!-- NÁHLED OBRÁZKU (LIGHTBOX) -->
-    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-sm items-center justify-center p-4">
-        <div class="max-w-4xl w-full bg-slate-900 border border-slate-700 rounded-3xl overflow-hidden shadow-2xl space-y-3 p-4">
-            <div class="flex items-center justify-between gap-3">
-                <p id="lightboxCaption" class="text-sm font-bold text-white truncate">Náhled</p>
-                <button id="lightboxClose" type="button" class="w-10 h-10 rounded-xl bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <img id="lightboxImg" src="" alt="" class="w-full max-h-[75vh] object-contain rounded-2xl bg-slate-950">
         </div>
     </div>
 
@@ -452,25 +372,15 @@
             document.getElementById(id)?.addEventListener("click", copyInvite);
         });
 
-        // Lightbox náhled
-        const lightbox = document.getElementById("lightbox");
-        const lightboxImg = document.getElementById("lightboxImg");
-        const lightboxCaption = document.getElementById("lightboxCaption");
-        const lightboxClose = document.getElementById("lightboxClose");
-
-        document.querySelectorAll("[data-preview]").forEach((el) => {
-            el.addEventListener("click", () => {
-                if (!lightbox || !lightboxImg || !lightboxCaption) return;
-                lightboxImg.src = el.getAttribute("data-preview") || "";
-                lightboxCaption.textContent = el.getAttribute("data-caption") || "Náhled";
-                lightbox.classList.remove("hidden");
-                lightbox.classList.add("flex");
+        // Vyhledávání v RP pravidlech
+        const ruleSearch = document.getElementById("ruleSearch");
+        ruleSearch?.addEventListener("input", () => {
+            const q = ruleSearch.value.trim().toLowerCase();
+            document.querySelectorAll(".rule-item").forEach((item) => {
+                const match = !q || item.textContent.toLowerCase().includes(q);
+                item.classList.toggle("hidden", !match);
             });
         });
-
-        function closeLightbox() {
-            lightbox?.classList.add("hidden");
-            lightbox?.classList.remove("flex");
-        }
-
-        lightboxClose?.addEventListener("click
+    </script>
+</body>
+</html>
