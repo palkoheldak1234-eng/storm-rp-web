@@ -94,7 +94,7 @@
         <section id="domov" class="space-y-6">
             <div class="flex flex-wrap items-center gap-2">
                 <span class="inline-flex items-center gap-2 bg-amber-500/15 text-amber-300 border border-amber-400/35 text-xs font-semibold px-3.5 py-1.5 rounded-full">
-                    <i class="fa-solid fa-champagne-glasses text-amber-300"></i> Brzy: 29. 12. 2026 – 5. 1. 2027
+                    <i class="fa-solid fa-champagne-glasses text-amber-300"></i> Silvestr: 29. 12. 2026 – 5. 1. 2027
                 </span>
                 <span class="inline-flex items-center gap-1.5 bg-sky-500/15 text-sky-300 border border-sky-400/30 text-xs font-semibold px-3 py-1.5 rounded-full">
                     <i class="fa-solid fa-fireworks"></i> Emergency Hamburg &amp; FiveM RP
@@ -127,7 +127,7 @@
             <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl">
                 <div class="bg-slate-900/80 border border-amber-500/25 rounded-2xl p-3.5 text-center">
                     <p class="text-lg sm:text-xl font-black text-amber-300">29.12–5.1</p>
-                    <p class="text-[11px] text-slate-400">Plánovaný event</p>
+                    <p class="text-[11px] text-slate-400">Aktivní event</p>
                 </div>
                 <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3.5 text-center">
                     <p class="text-lg sm:text-xl font-black text-sky-400">4</p>
@@ -269,118 +269,4 @@
         </section>
 
         <!-- 4. PŘIPOJIT SE -->
-        <section id="pripojit" class="bg-gradient-to-br from-amber-950/35 via-slate-900 to-blue-950/60 border border-amber-400/30 rounded-3xl p-6 sm:p-10 text-center space-y-5 shadow-2xl">
-            <h2 class="text-2xl sm:text-4xl font-black text-white">Silvestrovský event začíná 29. 12. 2026</h2>
-            <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
-                Připoj se na Discord už teď, ať ti neunikne start <strong class="text-amber-200">29. 12. 2026</strong> ani sváteční RP až do <strong class="text-amber-200">5. 1. 2027</strong>.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
-                <a href="https://discord.gg/AcmvWNaEh" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition">
-                    <i class="fa-brands fa-discord text-xl"></i>
-                    <span>Připojit se na Discord</span>
-                </a>
-                <button id="copyInviteSection" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-6 py-4 rounded-2xl transition">
-                    <i class="fa-regular fa-copy"></i>
-                    <span>discord.gg/AcmvWNaEh</span>
-                </button>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- PATIČKA -->
-    <footer class="border-t border-slate-800/80 bg-slate-950 py-6 px-4 text-center text-xs text-slate-500 space-y-1.5">
-        <p>&copy; 2026–2027 <span class="text-slate-300 font-semibold">Galfros Family RP CZ/SK</span> • Silvestrovská edice (29. 12. 2026 – 5. 1. 2027)</p>
-        <p>
-            Web vytvořil <span class="text-amber-300 font-semibold">helkos.</span> •
-            <a href="mailto:helkos.sk@gmail.com" class="hover:text-slate-300 underline">helkos.sk@gmail.com</a>
-        </p>
-    </footer>
-
-    <!-- FIXNÍ MOBILNÍ LIŠTA -->
-    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 glass border-t border-slate-800 px-3 py-2.5">
-        <div class="max-w-md mx-auto grid grid-cols-3 gap-2">
-            <a href="#pravidla" class="bg-slate-900/90 border border-slate-800 text-slate-200 rounded-xl py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5">
-                <i class="fa-solid fa-book text-amber-300"></i><span>Pravidla</span>
-            </a>
-            <a href="https://discord.gg/AcmvWNaEh" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 text-white rounded-xl py-2.5 text-xs font-bold flex items-center justify-center gap-1.5 shadow-lg">
-                <i class="fa-brands fa-discord"></i><span>Discord</span>
-            </a>
-            <button id="copyInviteBar" type="button" class="bg-slate-900/90 border border-slate-800 text-slate-200 rounded-xl py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5">
-                <i class="fa-regular fa-copy text-emerald-400"></i><span>Odkaz</span>
-            </button>
-        </div>
-    </div>
-
-    <!-- TOAST NOTIFIKACE -->
-    <div id="toast" class="fixed top-24 right-4 z-50 hidden bg-emerald-600 text-white text-xs sm:text-sm font-bold px-4 py-3 rounded-xl shadow-xl items-center gap-2">
-        <i class="fa-solid fa-circle-check"></i>
-        <span>Pozvánka na Discord byla zkopírována!</span>
-    </div>
-
-    <script>
-        const INVITE_URL = "https://discord.gg/AcmvWNaEh";
-
-        // Mobilní menu
-        const menuBtn = document.getElementById("menuBtn");
-        const mobileMenu = document.getElementById("mobileMenu");
-        const menuIcon = document.getElementById("menuIcon");
-
-        menuBtn?.addEventListener("click", () => {
-            const isOpen = !mobileMenu.classList.contains("hidden");
-            mobileMenu.classList.toggle("hidden", isOpen);
-            menuBtn.setAttribute("aria-expanded", String(!isOpen));
-            menuIcon.className = isOpen ? "fa-solid fa-bars text-lg" : "fa-solid fa-xmark text-lg";
-        });
-
-        document.querySelectorAll(".mobile-link").forEach((link) => {
-            link.addEventListener("click", () => {
-                mobileMenu?.classList.add("hidden");
-                menuBtn?.setAttribute("aria-expanded", "false");
-                if (menuIcon) menuIcon.className = "fa-solid fa-bars text-lg";
-            });
-        });
-
-        // Kopírování pozvánky + toast
-        const toast = document.getElementById("toast");
-        let toastTimer = null;
-
-        async function copyInvite() {
-            try {
-                await navigator.clipboard.writeText(INVITE_URL);
-            } catch {
-                const ta = document.createElement("textarea");
-                ta.value = INVITE_URL;
-                ta.style.position = "fixed";
-                ta.style.opacity = "0";
-                document.body.appendChild(ta);
-                ta.select();
-                document.execCommand("copy");
-                document.body.removeChild(ta);
-            }
-            if (!toast) return;
-            toast.classList.remove("hidden");
-            toast.classList.add("flex");
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => {
-                toast.classList.add("hidden");
-                toast.classList.remove("flex");
-            }, 2400);
-        }
-
-        ["copyInviteHero", "copyInviteMobile", "copyInviteSection", "copyInviteBar"].forEach((id) => {
-            document.getElementById(id)?.addEventListener("click", copyInvite);
-        });
-
-        // Vyhledávání v RP pravidlech
-        const ruleSearch = document.getElementById("ruleSearch");
-        ruleSearch?.addEventListener("input", () => {
-            const q = ruleSearch.value.trim().toLowerCase();
-            document.querySelectorAll(".rule-item").forEach((item) => {
-                const match = !q || item.textContent.toLowerCase().includes(q);
-                item.classList.toggle("hidden", !match);
-            });
-        });
-    </script>
-</body>
-</html>
+        <section id="pripojit" class="bg-gradient-to-br from-amber-950/35 via-slate-900 to-blue-950/60 border border-amber-400/30 rounded-3xl p-6 sm:p-10 t
