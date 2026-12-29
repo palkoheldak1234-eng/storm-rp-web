@@ -8,9 +8,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        section, header {
-            scroll-margin-top: 88px;
-        }
+        section, header { scroll-margin-top: 88px; }
         body {
             background-color: #090b14;
             background-image:
@@ -19,7 +17,7 @@
                 radial-gradient(circle at 52% 92%, rgba(168, 85, 247, 0.15) 0%, transparent 55%);
         }
         .glass {
-            background: rgba(15, 23, 42, 0.84);
+            background: rgba(15, 23, 42, 0.88);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
@@ -29,29 +27,24 @@
             width: 100%;
             height: 100%;
             pointer-events: none;
-            z-index: 10;
+            z-index: 5;
         }
     </style>
 </head>
 <body class="text-slate-100 font-sans antialiased min-h-screen flex flex-col justify-between pb-20 md:pb-0 selection:bg-amber-400/30 selection:text-amber-100">
 
-    <!-- OHŇOSTROJOVÉ CANVAS POZADIE -->
     <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
 
     <!-- HLAVIČKA -->
     <header class="glass border-b border-amber-500/20 sticky top-0 z-40">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
             <a href="#domov" class="flex items-center gap-3 min-w-0">
-                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-amber-400/25 to-blue-600/25 border border-amber-400/50 shadow-lg flex items-center justify-center shrink-0">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400/25 to-blue-600/25 border border-amber-400/50 flex items-center justify-center shrink-0">
                     <i class="fa-solid fa-champagne-glasses text-amber-300 text-lg"></i>
                 </div>
                 <div class="flex flex-col min-w-0">
-                    <span class="text-base sm:text-xl font-black tracking-wide uppercase text-white truncate">
-                        Galfros Family
-                    </span>
-                    <span class="text-[10px] text-amber-300 font-mono tracking-widest uppercase -mt-0.5 truncate">
-                        RP CZ SK • SILVESTR 29.12.–5.1.
-                    </span>
+                    <span class="text-base sm:text-xl font-black tracking-wide uppercase text-white truncate">Galfros Family</span>
+                    <span class="text-[10px] text-amber-300 font-mono tracking-widest uppercase -mt-0.5 truncate">RP CZ SK • SILVESTR 29.12.–5.1.</span>
                 </div>
             </a>
 
@@ -68,38 +61,27 @@
                     <i class="fa-solid fa-wand-magic-sparkles"></i>
                     <span id="fireworksLabel">Ohňostroje: ON</span>
                 </button>
-                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex bg-gradient-to-r from-amber-500 to-blue-600 hover:from-amber-400 hover:to-blue-500 text-slate-950 text-xs sm:text-sm font-black px-4 py-2.5 rounded-xl transition items-center gap-2 shadow-lg shadow-amber-950/50">
+                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex bg-gradient-to-r from-amber-500 to-blue-600 hover:from-amber-400 hover:to-blue-500 text-slate-950 text-xs sm:text-sm font-black px-4 py-2.5 rounded-xl transition items-center gap-2">
                     <i class="fa-brands fa-discord"></i>
                     <span>Hrát RP</span>
                 </a>
-                <button id="menuBtn" type="button" aria-label="Otevřít menu" aria-expanded="false" class="md:hidden w-11 h-11 rounded-xl bg-slate-900 border border-slate-700/80 text-slate-200 flex items-center justify-center active:scale-95 transition">
+                <button id="menuBtn" type="button" aria-label="Otevřít menu" aria-expanded="false" class="md:hidden w-11 h-11 rounded-xl bg-slate-900 border border-slate-700/80 text-slate-200 flex items-center justify-center">
                     <i id="menuIcon" class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
         </div>
 
-        <!-- MOBILNÍ MENU -->
         <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800/80 bg-slate-950/98 px-4 py-4 space-y-2">
-            <a href="#domov" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
-                <span>Domů</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
-            </a>
-            <a href="#novorocni-video" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
-                <span>Novoroční video</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
-            </a>
-            <a href="#vedeni" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
-                <span>Vedení serveru</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
-            </a>
-            <a href="#pravidla" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
-                <span>RP Pravidla</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
-            </a>
-            <a href="#pripojit" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">
-                <span>Připojit se</span><i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
-            </a>
+            <a href="#domov" class="mobile-link block px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">Domů</a>
+            <a href="#novorocni-video" class="mobile-link block px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">Novoroční video</a>
+            <a href="#vedeni" class="mobile-link block px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">Vedení serveru</a>
+            <a href="#pravidla" class="mobile-link block px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">RP Pravidla</a>
+            <a href="#pripojit" class="mobile-link block px-4 py-3 rounded-xl bg-slate-900/70 text-slate-100 font-semibold text-sm">Připojit se</a>
             <div class="pt-2 grid grid-cols-2 gap-2">
-                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2">
-                    <i class="fa-brands fa-discord text-sm"></i><span>Discord</span>
+                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 text-white font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-discord"></i><span>Discord</span>
                 </a>
-                <button id="copyInviteMobile" type="button" class="bg-slate-800 hover:bg-slate-700 text-slate-100 font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2">
+                <button id="copyInviteMobile" type="button" class="bg-slate-800 text-slate-100 font-bold py-3 rounded-xl text-xs flex items-center justify-center gap-2">
                     <i class="fa-regular fa-copy"></i><span>Kopírovat</span>
                 </button>
             </div>
@@ -113,7 +95,7 @@
         <section id="domov" class="space-y-6">
             <div class="flex flex-wrap items-center gap-2">
                 <span class="inline-flex items-center gap-2 bg-amber-500/15 text-amber-300 border border-amber-400/35 text-xs font-semibold px-3.5 py-1.5 rounded-full">
-                    <i class="fa-solid fa-champagne-glasses text-amber-300"></i> Silvestr: 29. 12. 2026 – 5. 1. 2027
+                    <i class="fa-solid fa-champagne-glasses"></i> Silvestr: 29. 12. 2026 – 5. 1. 2027
                 </span>
                 <span class="inline-flex items-center gap-1.5 bg-sky-500/15 text-sky-300 border border-sky-400/30 text-xs font-semibold px-3 py-1.5 rounded-full">
                     <i class="fa-solid fa-fireworks"></i> Emergency Hamburg &amp; FiveM RP
@@ -125,24 +107,145 @@
             </h1>
 
             <p class="text-slate-300 text-sm sm:text-lg max-w-2xl leading-relaxed">
-                Připrav se na konec roku 2026 a přivítání 2027 v našem CZ/SK RP serveru. Silvestrovská edice proběhne od <strong class="text-amber-200">29. 12. 2026 do 5. 1. 2027</strong> — těšit se můžeš na večerní srazy, ohňostroje a silnou komunitu.
+                Silvestrovská edice proběhne od <strong class="text-amber-200">29. 12. 2026 do 5. 1. 2027</strong>. Připoj se na večerní RP srazy, ohňostroje a komunitu CZ/SK.
             </p>
 
             <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-1">
-                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-blue-600 hover:from-amber-400 hover:to-blue-500 text-slate-950 font-black px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-amber-950/50">
-                    <i class="fa-brands fa-discord text-lg"></i>
-                    <span>Připojit se na Discord</span>
+                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-amber-500 to-blue-600 hover:from-amber-400 hover:to-blue-500 text-slate-950 font-black px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-discord text-lg"></i><span>Připojit se na Discord</span>
                 </a>
                 <a href="#novorocni-video" class="bg-slate-900 hover:bg-slate-800 border border-amber-400/35 text-amber-200 font-semibold px-5 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-play"></i>
-                    <span>Novoroční video</span>
+                    <i class="fa-solid fa-play"></i><span>Novoroční video</span>
                 </a>
                 <button id="copyInviteHero" type="button" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
-                    <i class="fa-regular fa-copy"></i>
-                    <span>Kopírovat pozvánku</span>
+                    <i class="fa-regular fa-copy"></i><span>Kopírovat pozvánku</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 1B. NOVOROČNÍ VIDEO -->
+        <section id="novorocni-video" class="bg-slate-900/95 border border-amber-400/30 rounded-3xl p-5 sm:p-8 space-y-5 shadow-2xl">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="space-y-1">
+                    <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-300 bg-amber-500/15 px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-film"></i> Speciální přání
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Šťastný nový rok přeje Galfros Family</h2>
+                </div>
+                <button id="burstBtn" type="button" class="bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 text-xs font-bold px-4 py-2.5 rounded-xl transition self-start sm:self-auto flex items-center gap-2">
+                    <i class="fa-solid fa-fireworks"></i><span>Odpálit ohňostroj</span>
                 </button>
             </div>
 
-            <!-- RYCHLÉ METRIKY -->
-            <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl">
-                <div class
+            <div class="relative mx-auto w-full max-w-[360px] aspect-[9/16] rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 shadow-xl">
+                <iframe
+                    class="w-full h-full"
+                    src="https://www.youtube-nocookie.com/embed/d9bC9Bun1Jc?rel=0&modestbranding=1"
+                    title="Šťastný nový rok 2027! Čarovný 3D novoročný pozdrav"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+            </div>
+
+            <div class="text-center space-y-1 text-xs text-slate-400">
+                <p>Ak sa prehrávač nenačíta, otvor video priamo: <a href="https://youtube.com/shorts/d9bC9Bun1Jc?si=KTAsg-Aa7g8e2FEK" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline">YouTube Shorts – Cozy World Windows</a></p>
+            </div>
+        </section>
+
+        <!-- 2. VEDENÍ SERVERU -->
+        <section id="vedeni" class="space-y-6">
+            <div class="space-y-1.5">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Vedení serveru</h2>
+                <p class="text-slate-400 text-sm">Hlavní lidé, kteří se starají o chod, směr a komunitu Galfros Family</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-slate-900/95 border border-amber-500/40 p-5 rounded-2xl space-y-2">
+                    <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-300 bg-amber-500/15 px-2.5 py-1 rounded-full">1. Majiteľ</span>
+                    <h3 class="text-lg font-black text-white">Galfros</h3>
+                    <p class="text-slate-400 text-xs">Hlavní zakladatel a majitel projektu Galfros Family.</p>
+                </div>
+                <div class="bg-slate-900/95 border border-sky-500/50 p-5 rounded-2xl space-y-2">
+                    <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-sky-300 bg-sky-500/15 px-2.5 py-1 rounded-full">2. Zástupca hl. majitela</span>
+                    <h3 class="text-lg font-black text-white">helkos</h3>
+                    <p class="text-slate-400 text-xs">Druhý nejvyšší ve vedení, zástupce hlavního majitele a správce webu.</p>
+                </div>
+                <div class="bg-slate-900/95 border border-purple-500/40 p-5 rounded-2xl space-y-2">
+                    <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-purple-300 bg-purple-500/15 px-2.5 py-1 rounded-full">Hlsp.majitel</span>
+                    <h3 class="text-lg font-black text-white">Filip</h3>
+                    <p class="text-slate-400 text-xs">Hlavní spolumajitel dohlížející na strategii a komunitu.</p>
+                </div>
+                <div class="bg-slate-900/95 border border-emerald-500/40 p-5 rounded-2xl space-y-2">
+                    <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 px-2.5 py-1 rounded-full">Hl.manazer</span>
+                    <h3 class="text-lg font-black text-white">Glomaty_</h3>
+                    <p class="text-slate-400 text-xs">Hlavní manažer koordinující organizaci, systém a tým.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. RP PRAVIDLA -->
+        <section id="pravidla" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div class="space-y-1.5">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white">RP PRAVIDLA – Galfros Family RP CZ/SK</h2>
+                    <p class="text-slate-400 text-sm">Přehled 33 RP pravidel pro Emergency Hamburg / FiveM RP.</p>
+                </div>
+                <input id="ruleSearch" type="search" placeholder="Hledat pravidlo (RDM, /me, Safe Zone...)" class="w-full sm:w-72 bg-slate-900/95 border border-slate-700/80 focus:border-amber-400 focus:outline-none rounded-xl px-3.5 py-2.5 text-sm text-slate-100 placeholder:text-slate-500">
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-slate-900/95 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-3">
+                    <h3 class="text-lg sm:text-xl font-black text-amber-300">1. Základní RP pravidla</h3>
+                    <ul class="divide-y divide-slate-800/80 text-sm text-slate-300">
+                        <li class="rule-item py-2.5"><strong class="text-white">2. RDM (Random Deathmatch)</strong> – Napadení nebo zabití hráče bez RP důvodu.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">3. VDM (Vehicle Deathmatch)</strong> – Používání vozidla k bezdůvodnému napadání hráčů.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">4. FailRP</strong> – Nereálné nebo nelogické chování v RP.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">5. MetaGaming (MG)</strong> – Používání informací získaných mimo RP ve hře.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">6. PowerGaming (PG)</strong> – Vynucování nereálných akcí nebo výsledků na ostatních hráčích.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">7. Mixing</strong> – Míchání IC a OOC komunikace.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">8. Combat Logging</strong> – Odpojení ze hry během RP situace, aby ses jí vyhnul.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">9. NLR (New Life Rule)</strong> – Po smrti se nesmíš vrátit do předchozí situace, pokud to pravidla serveru zakazují.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">10. Revenge Kill (RK)</strong> – Pomsta za předchozí smrt.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">11. Cop Baiting</strong> – Úmyslné provokování policie bez RP důvodu.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-900/95 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-3">
+                    <h3 class="text-lg sm:text-xl font-black text-sky-400">12. Komunikace a RP příkazy</h3>
+                    <ul class="divide-y divide-slate-800/80 text-sm text-slate-300">
+                        <li class="rule-item py-2.5"><strong class="text-white">13. IC</strong> – Komunikace a dění přímo ve hře.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">14. OOC</strong> – Komunikace mimo herní postavu.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">15. /me</strong> – Popisuje činnost tvé postavy.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">16. /do</strong> – Popisuje okolnosti nebo výsledek RP situace.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">17. LOOC</strong> – Místní komunikace mimo RP.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">18. OOC Chat</strong> – Chat mimo herní svět.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-900/95 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-3">
+                    <h3 class="text-lg sm:text-xl font-black text-emerald-400">19. Další RP pravidla</h3>
+                    <ul class="divide-y divide-slate-800/80 text-sm text-slate-300">
+                        <li class="rule-item py-2.5"><strong class="text-white">20. NVL (No Value of Life)</strong> – Nevážení si života vlastní postavy.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">21. FearRP</strong> – Strach postavy v nebezpečných situacích.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">22. NonRP Driving</strong> – Nereálné řízení vozidla.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">23. KOS (Kill On Sight)</strong> – Napadení hráče bez předchozí RP interakce.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">24. CK (Character Kill)</strong> – Definitivní ukončení postavy.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">25. PK (Player Kill)</strong> – Smrt postavy s omezenými následky podle pravidel serveru.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">26. RDA (Random Arrest)</strong> – Zatčení hráče bez RP důvodu.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">27. SCD (Spawn Camping)</strong> – Čekání u spawnu a obtěžování hráčů.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">28. VDM</strong> – Zneužívání vozidla v RP.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">29. AFK</strong> – Hráč je mimo klávesnici.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">30. Green Zone</strong> – Bezpečná zóna, kde platí zvláštní omezení.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">31. Safe Zone</strong> – Místo chráněné před konflikty.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">32. Quick Action</strong> – Nerealisticky rychlé provádění akcí bez odpovídajícího RP.</li>
+                        <li class="rule-item py-2.5"><strong class="text-white">33. Value of Life (VoL)</strong> – Hodnota života postavy.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PŘIPOJIT SE -->
+        <section id="pripojit" class="bg-gradient-to-br from-amber-950/35 via-slate-900 to-blue-950/60 border border-amber-400/30 rounded-3xl p-6 sm:p-10 text-center space-y-5">
+            <h2 class="text-2xl sm:text-4xl font-black text-white">Silvestrovský event běží 29. 12. 2026 – 5. 1. 2027</h2>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+                <a href="https://discord.gg/CCeveJU9m4" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex item
